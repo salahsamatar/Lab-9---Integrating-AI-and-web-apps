@@ -1,0 +1,16 @@
+<h2>thank you for your feedback!</h2>
+
+<p><strong>your message:</strong> {{message}}</p>
+
+{{#if departments.length}}
+    <p><strong>your feedback has been routed to:</strong></p>
+    {{#each departments}}
+        <span class="dept-tag">{{this}}</span>
+    {{/each}}
+{{else}}
+    <p>we couldn't identify a specific department for your feedback.
+       it has been forwarded to student services for review.</p>
+{{/if}}
+
+<br><br>
+<a href="/">submit more feedback</a>
